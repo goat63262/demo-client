@@ -1,0 +1,14 @@
+{
+ "client_id": "https://goat63262.github.io/demo-client/rapp.json",
+ "client_name": "zq rapp",
+ "redirect_uris": [
+  "zqapp://cb"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
