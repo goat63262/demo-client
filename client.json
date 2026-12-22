@@ -1,0 +1,20 @@
+{
+  "client_id": "https://goat63262.github.io/demo-client/client.json",
+  "client_name": "Test client",
+  "redirect_uris": [
+    "http://127.0.0.1/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "logo_uri": "https://t1vklvzsvlub6ef037w5hxitvk1bp6dv.oastify.com/doc-logo.png",
+  "client_uri": "https://t1vklvzsvlub6ef037w5hxitvk1bp6dv.oastify.com/doc-client",
+  "policy_uri": "https://t1vklvzsvlub6ef037w5hxitvk1bp6dv.oastify.com/doc-policy",
+  "tos_uri": "https://t1vklvzsvlub6ef037w5hxitvk1bp6dv.oastify.com/doc-tos",
+  "jwks_uri": "https://t1vklvzsvlub6ef037w5hxitvk1bp6dv.oastify.com/doc-jwks.json"
+}
