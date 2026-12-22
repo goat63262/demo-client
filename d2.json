@@ -1,0 +1,20 @@
+{
+ "client_id": "https://goat63262.github.io/demo-client/d2.json",
+ "client_name": "zq d2",
+ "redirect_uris": [
+  "http://127.0.0.1/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "logo_uri": "https://x75dl16mca2cv7rmytopu6ld349uxj.oastify.com/doc-logo.png",
+ "client_uri": "https://x75dl16mca2cv7rmytopu6ld349uxj.oastify.com/doc-client",
+ "policy_uri": "https://x75dl16mca2cv7rmytopu6ld349uxj.oastify.com/doc-policy",
+ "tos_uri": "https://x75dl16mca2cv7rmytopu6ld349uxj.oastify.com/doc-tos",
+ "jwks_uri": "https://x75dl16mca2cv7rmytopu6ld349uxj.oastify.com/doc-jwks.json"
+}
