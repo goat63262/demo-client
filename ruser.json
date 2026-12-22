@@ -1,0 +1,14 @@
+{
+ "client_id": "https://goat63262.github.io/demo-client/ruser.json",
+ "client_name": "zq ruser",
+ "redirect_uris": [
+  "https://pentest.cdd.io@goat63262.github.io/demo-client/cb"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
